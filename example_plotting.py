@@ -4,7 +4,7 @@ from pathlib import Path
 
 data = LimbDarkeningData()
 
-wavelength = "4384.08"
+wavelength = "4416.68"
 
 fig, axes = plt.subplots(2, 2, figsize=(14, 10))
 
@@ -21,7 +21,7 @@ plt.tight_layout()
 figures_dir = Path("/data/mdata/projects/matura_projects/limb_darkening_2026/figures")
 figures_dir.mkdir(parents=True, exist_ok=True)
 
-output_path = figures_dir / "limb_darkening_plots.png"
+output_path = figures_dir / f"example_plotting_{wavelength}.png"
 plt.savefig(output_path, dpi=150, bbox_inches='tight')
 print(f"Plots saved to {output_path}")
 
