@@ -4,7 +4,7 @@ from pathlib import Path
 
 data = LimbDarkeningData()
 
-wavelength = "4416.68"
+wavelength = "4419.7"
 
 fig, axes = plt.subplots(2, 2, figsize=(14, 10))
 
