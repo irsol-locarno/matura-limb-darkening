@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "astropy>=7.2.0",
+    "lightweaver>=0.16.3",
     "matplotlib>=3.11.0",
     "numpy>=2.4.6",
     "scipy>=1.17.1",
