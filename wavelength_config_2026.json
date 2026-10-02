@@ -1,0 +1,66 @@
+{
+  "data_dir": "/data/mdata/projects/matura_projects/limb_darkening_2026/data/240914/reduced",
+  "data_key": "si",
+  "wavelengths": {
+    "4384": {
+      "north": {
+        "center": [
+          "4384_m2.dat",
+          "4384_m5.dat",
+          "4384_m8.dat",
+          "4384_m11.dat",
+          "4384_m14.dat"
+        ],
+        "limb": [
+          "4384_m1.dat",
+          "4384_m3.dat",
+          "4384_m4.dat",
+          "4384_m6.dat",
+          "4384_m7.dat",
+          "4384_m9.dat",
+          "4384_m10.dat",
+          "4384_m12.dat",
+          "4384_m13.dat"
+        ]
+      },
+      "south": {
+        "center": [
+          "4384_m16.dat",
+          "4384_m19.dat",
+          "4384_m22.dat",
+          "4384_m25.dat",
+          "4384_m28.dat"
+        ],
+        "limb": [
+          "4384_m15.dat",
+          "4384_m17.dat",
+          "4384_m18.dat",
+          "4384_m20.dat",
+          "4384_m21.dat",
+          "4384_m23.dat",
+          "4384_m24.dat",
+          "4384_m26.dat",
+          "4384_m27.dat"
+        ]
+      }
+    }
+  },
+  "mu_values": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "center_sequence": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ]
+}

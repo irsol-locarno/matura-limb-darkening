@@ -160,9 +160,15 @@ plt.tight_layout()
 height_km = atmosphere.height / 1e3      # m → km
 mask = height_km <= 3000             # limit to ~3000 km
 
+tau_ref_500 = atmosphere.tauRef
+
+
 plt.figure(figsize=(8, 5))
 plt.plot(height_km[mask], atmosphere.temperature[mask])
 plt.xlabel('Height [km]')
+
+# plt.plot(np.log10(tau_ref_500), atmosphere.temperature)
+# plt.xlabel(r'$log(\tau)$')
 plt.ylabel('Temperature [K]')
 plt.title('Temperature structure (FALC)')
 
